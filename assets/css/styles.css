@@ -47,6 +47,13 @@ section{padding:72px 0}
 .buy-banner-kicker{display:block;margin-bottom:3px;color:var(--header-brand);font-size:.75rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
 .buy-banner-inner h2{margin:0;font-size:clamp(1.35rem,3vw,1.8rem)}
 .buy-banner-inner p{margin:4px 0 0;color:var(--header-text);opacity:.88}
+.purchase-cta{padding:34px 0}
+.purchase-cta-card{padding:30px;border-radius:24px;background:var(--header-bg);color:var(--header-text)}
+.purchase-cta-kicker{display:block;margin-bottom:6px;color:var(--header-brand);font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.purchase-cta-card h2{margin:0 0 8px;font-size:clamp(1.8rem,4vw,2.5rem)}
+.purchase-cta-price{margin:0 0 10px;color:var(--header-brand);font:800 clamp(1.55rem,4vw,2.2rem) 'Fraunces',Georgia,serif}
+.purchase-cta-card>p:not(.purchase-cta-price){max-width:68ch;margin:0;color:var(--header-text);opacity:.9}
+.purchase-cta-card .cta{margin-top:20px}
 .tag{display:inline-block;background:var(--leaf);color:var(--green);font-weight:700;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;padding:5px 14px;border-radius:99px;margin-bottom:14px}
 h2{font-size:clamp(1.8rem,4vw,2.6rem)}
 .split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
@@ -84,6 +91,7 @@ footer{background:#2a1740;color:#e9ddf7;text-align:center;padding:28px 20px;font
 .float{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:9;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.3);text-decoration:none;font-size:1.7rem}
 .view{display:none}.view.on{display:block}
 @media(max-width:760px){.split{grid-template-columns:1fr}.logo{font-size:1.1rem}nav button{padding:8px 9px;font-size:.88rem}.buy-banner{padding-top:12px}.buy-banner-inner{align-items:flex-start;flex-direction:column;gap:14px;padding:18px}.buy-banner-inner .btn{width:100%;justify-content:center}.hero{width:calc(100% - 20px);margin-top:10px;border-radius:20px}}
+@media(max-width:760px){.purchase-cta{padding:24px 0}.purchase-cta-card{padding:24px 20px}.purchase-cta-card .cta .btn{justify-content:center;width:100%}}
 @media(max-width:760px){.product-gallery{height:340px;grid-template-columns:1fr 1fr}.product-gallery figcaption{font-size:.82rem;padding:24px 10px 10px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
 
